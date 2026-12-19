@@ -11,7 +11,7 @@ gunicorn = "==27.0.1"
 gevent = "*"
 app-common-python = "==0.3.0"
 splunk-handler = "*"
-urllib3 = "==2.8.0"
+urllib3 = "==2.8.1"
 
 [dev-packages]
 pre-commit = "==4.7.0"
