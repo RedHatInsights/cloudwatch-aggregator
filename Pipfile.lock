@@ -34,19 +34,19 @@
         },
         "boto3": {
             "hashes": [
-                "sha256:2c409a88c1da3402fbd6d0db87dc4bd77d0815b4ae95f9dc8a79cd7164900b82",
-                "sha256:f1f254d8a83fcc177244188361172ebfc33a6de4b033523b9a233f8f73a722b8"
+                "sha256:288727074da59b1950d4ad9c849511e3240a4d8fc8ab52e15fc01cd417ad0268",
+                "sha256:c840554b55b763a8126c8565af7c81a3b7fa4a45cc109fe72f45db8f840a34cd"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==1.45.5"
+            "version": "==1.45.11"
         },
         "botocore": {
             "hashes": [
-                "sha256:61c8dfd2c779b772305c3abb41f070424215eec602fb6ef2449ae5843982c3e4",
-                "sha256:7f9ce313e76d13cd78b6f32ad4de12e8e4e9d025f31c29df97dfd12ee688bda9"
+                "sha256:1e685641174232f8602a3fef9154b9de1fed3c1068c0cae403449f836f46a2ea",
+                "sha256:43607ae241b05d5e1b71898ab635a921b42a09bdd91f0406389d4395ed552475"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==1.45.5"
+            "version": "==1.45.11"
         },
         "certifi": {
             "hashes": [
@@ -616,11 +616,11 @@
         },
         "s3transfer": {
             "hashes": [
-                "sha256:5a95b3b2406d40a141aaecc970015a4121fa7a34f6645284066cae069d1fa0e3",
-                "sha256:9c2dbe1969cf080cbe1da01a99e96875c790dd4c98cfcc87b6f78a88b7b1d34b"
+                "sha256:0b4f8516a5dda809eba31d0838da0222a267363f9d7666fb7f8e03aeed69790f",
+                "sha256:7678443a7355e24cf8ccd23626211aa95080518465c5a89e8b2e74e3989e40bb"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==0.19.4"
+            "version": "==0.19.5"
         },
         "splunk-handler": {
             "hashes": [
@@ -796,11 +796,11 @@
         },
         "python-discovery": {
             "hashes": [
-                "sha256:00d778df9a6305af0e7dbbe86a5c383f9e6e7480e847b4d7fa0b7675f4c4a63f",
-                "sha256:8d15f34d9132be6d6c9aa3293f46a793341172c5f12aeefd591daa3adcc61d12"
+                "sha256:9223903b3c5170eeeef83a545acdcb3ded286c1e6907a114b1d6d7d60b48156a",
+                "sha256:e47994a5ee081f7e59bd697f239a786720db74728989c6c5c42ffa17d145712f"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==1.9.15"
+            "version": "==1.9.16"
         },
         "pyyaml": {
             "hashes": [
