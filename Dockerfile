@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/python:3.14.7-builder@sha256:cf2995050c92438fad912a5c93d11a54d73941417732cf7ed26bc575de8d9396
+FROM registry.access.redhat.com/hi/python:3.15.3-builder@sha256:4f17b13fdd53232ebb40caae62cb51c9170793a1c5ebb556ab7325fa717f2bf9
 
 USER root
 
